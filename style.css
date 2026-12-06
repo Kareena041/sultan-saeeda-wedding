@@ -1,0 +1,344 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #080808;
+    font-family: Georgia, serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+    color: #d9b76e;
+}
+
+.invitation {
+    width: 100%;
+    max-width: 650px;
+    min-height: 750px;
+    padding: 60px 35px;
+    text-align: center;
+    border: 2px solid #c9a44c;
+    outline: 1px solid #c9a44c;
+    outline-offset: 8px;
+    background: linear-gradient(145deg, #151515, #050505);
+    box-shadow: 0 0 35px rgba(201, 164, 76, 0.2);
+}
+
+.top-design {
+    font-size: 35px;
+    color: #e8c675;
+    margin-bottom: 35px;
+}
+
+.welcome {
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: #d8bd83;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: normal;
+    color: #edcf87;
+    margin-bottom: 20px;
+}
+
+.gold-line {
+    width: 100px;
+    height: 2px;
+    background: #c9a44c;
+    margin: 20px auto;
+}
+
+.invite-text {
+    font-size: 17px;
+    font-style: italic;
+    color: #d9c69d;
+    margin: 30px 0;
+}
+
+.couple {
+    margin: 35px 0;
+}
+
+.couple h2 {
+    font-size: 35px;
+    font-weight: normal;
+    color: #f1d58f;
+}
+
+.ampersand {
+    display: block;
+    font-size: 30px;
+    color: #ffffff;
+    margin: 10px 0;
+}
+
+.message {
+    max-width: 400px;
+    margin: 30px auto;
+    line-height: 1.8;
+    color: #d4c8ae;
+    font-size: 16px;
+}
+
+.date {
+    margin: 40px 0;
+}
+
+.date p {
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.date h3 {
+    font-size: 25px;
+    font-weight: normal;
+    color: #f2d28a;
+}
+
+button {
+    padding: 15px 35px;
+    background: transparent;
+    border: 1px solid #c9a44c;
+    color: #e9cc85;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+button:hover {
+    background: #c9a44c;
+    color: #080808;
+    box-shadow: 0 0 20px rgba(201, 164, 76, 0.4);
+}
+
+.footer {
+    margin-top: 40px;
+    font-size: 13px;
+    font-style: italic;
+    color: #bda66e;
+}
+
+@media (max-width: 500px) {
+    .invitation {
+        padding: 45px 18px;
+    }
+
+    h1 {
+        font-size: 35px;
+    }
+
+    .couple h2 {
+        font-size: 28px;
+    }
+
+    .date h3 {
+        font-size: 21px;
+    }
+}
+
+
+.sparkles {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 0;
+    color: #e8c675;
+}
+
+.sparkles span {
+    font-size: 25px;
+    animation: sparkle 2s infinite alternate;
+}
+
+.sparkles span:nth-child(even) {
+    animation-delay: 1s;
+}
+
+@keyframes sparkle {
+    from {
+        opacity: 0.3;
+        transform: translateY(0) rotate(0deg);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(-12px) rotate(25deg);
+    }
+}
+
+
+.timer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.timer div {
+    border: 1px solid #c9a44c;
+    padding: 15px 12px;
+    min-width: 80px;
+    text-align: center;
+    background: #15110a;
+}
+
+.timer span {
+    display: block;
+    font-size: 26px;
+    color: #f1d58f;
+    margin-bottom: 5px;
+}
+
+.timer small {
+    color: #d9c69d;
+    font-size: 12px;
+}
+
+
+.countdown {
+    margin: 55px 0;
+    padding: 15px 10px;
+}
+
+.countdown h2 {
+    margin-bottom: 35px;
+    line-height: 1.5;
+}
+
+.timer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.timer div {
+    border: 1px solid #c9a44c;
+    padding: 22px 15px;
+    min-width: 95px;
+    min-height: 100px;
+    text-align: center;
+    background: #15110a;
+}
+
+.timer span {
+    display: block;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.timer small {
+    font-size: 13px;
+}
+
+
+.events {
+    margin: 65px 0;
+    text-align: center;
+}
+
+.events h2 {
+    color: #e8c675;
+    font-size: 30px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.event-subtitle {
+    color: #d9c69d;
+    font-style: italic;
+    margin-bottom: 35px;
+}
+
+.event-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.event-card {
+    border: 1px solid #c9a44c;
+    padding: 30px 15px;
+    background: #15110a;
+    transition: 0.4s;
+}
+
+.event-card:hover {
+    background: #c9a44c;
+    transform: translateY(-5px);
+}
+
+.event-card h3 {
+    color: #f1d58f;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.event-card p {
+    color: #d9c69d;
+    font-size: 13px;
+}
+
+.event-card:hover h3,
+.event-card:hover p {
+    color: #080808;
+}
+
+@media (max-width: 450px) {
+    .event-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+#details {
+    display: none;
+}
+
+#details.show {
+    display: block;
+}
+
+#cover {
+    display: block;
+    min-height: 100vh;
+}
+
+#thankyou button {
+    margin-top: 25px;
+}
+
+/* Reduce Cover Page Spacing */
+
+.date {
+    margin: 20px 0;
+}
+
+.countdown {
+    margin: 15px 0;
+    padding: 5px 10px;
+}
+
+.countdown h2 {
+    margin-bottom: 20px;
+}
+
+/* Events Page Spacing */
+
+.events {
+    margin-top: 25px;
+}
+
+.top-design {
+    margin-bottom: 15px;
+}

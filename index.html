@@ -1,0 +1,294 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sultan & Saeeda | Wedding Invitation</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="invitation">
+
+    <!-- PAGE 1: COVER -->
+    <section id="cover">
+
+        <div class="top-design">✦ ❀ ✦</div>
+
+        <p class="welcome">TOGETHER WITH THEIR FAMILIES</p>
+
+        <h1>Wedding Invitation</h1>
+
+        <div class="sparkles">
+            <span>✦</span>
+            <span>❀</span>
+            <span>✦</span>
+            <span>✧</span>
+            <span>❀</span>
+        </div>
+
+        <div class="gold-line"></div>
+
+        <p class="invite-text">Two Hearts, One Beautiful Journey</p>
+
+        <div class="couple">
+            <h2>SULTAN SHAIKH</h2>
+            <span class="ampersand">&</span>
+            <h2>SAEEDA SHAIKH</h2>
+        </div>
+
+        <p class="message">
+            We request the pleasure of your presence
+            as we celebrate our special day.
+        </p>
+
+        <div class="date">
+            <p>THE WEDDING DAY</p>
+            <h3>25 December 2026</h3>
+        </div>
+
+        <div class="countdown">
+            <h2>Counting Down to Forever</h2>
+
+            <div class="timer">
+                <div><span id="days">00</span><small>Days</small></div>
+                <div><span id="hours">00</span><small>Hours</small></div>
+                <div><span id="minutes">00</span><small>Minutes</small></div>
+                <div><span id="seconds">00</span><small>Seconds</small></div>
+            </div>
+        </div>
+
+        <button onclick="openInvitation()">Open Invitation ♡</button>
+
+        <p class="footer">A Celebration of Love & Forever</p>
+
+    </section>
+
+
+    <!-- PAGE 2: EVENTS -->
+    <section id="details" class="events" style="display:none;">
+
+        <div class="top-design">✦ ❀ ✦</div>
+
+        <p class="welcome">SULTAN & SAEEDA</p>
+
+        <h1>Wedding Celebrations</h1>
+
+        <div class="gold-line"></div>
+
+        <p class="event-subtitle">
+            Four Moments, One Beautiful Celebration
+        </p>
+
+        <div class="event-container">
+
+            <div class="event-card" onclick="showHaldi()">
+                <h3>Haldi 💛</h3>
+                <p>22 December 2026</p>
+            </div>
+
+            <div class="event-card" onclick="showMehndi()">
+                <h3>Mehndi 💜</h3>
+                <p>22 December 2026</p>
+            </div>
+
+            <div class="event-card" onclick="showNikah()">
+                <h3>Nikah 🤍</h3>
+                <p>25 December 2026</p>
+            </div>
+
+            <div class="event-card" onclick="showReception()">
+                <h3>Reception ❤️</h3>
+                <p>27 December 2026</p>
+            </div>
+
+        </div>
+
+        <div class="gold-line"></div>
+
+        <p class="message">
+            Your presence will make our celebration
+            even more special.
+        </p>
+
+        <p class="footer">A Celebration of Love & Forever</p>
+
+    </section>
+
+
+    <!-- PAGE 3: MEHNDI -->
+    <section id="mehndi" style="display:none; text-align:center; padding:40px 20px;">
+
+        <div class="top-design">✦ ❀ ✦</div>
+
+        <p class="welcome">SULTAN & SAEEDA</p>
+
+        <h1>Mehndi Ceremony</h1>
+
+        <div class="gold-line"></div>
+
+        <h2>22 December 2026</h2>
+
+        <p class="message">A Beautiful Celebration of Love</p>
+
+        <h2>Mehndi Special Moments 💚</h2>
+
+        <img src="mehndi.png" alt="Mehndi Decoration"
+             style="width:80%; max-width:550px; border:3px solid gold; border-radius:12px; margin:20px auto; display:block;">
+
+        <div class="dress-code">
+            <h2>🌸 Theme & Dress Code 🌸</h2>
+            <h3>Purple, Green & Yellow</h3>
+            <p><b>Ladies:</b> Purple, Green or Yellow Outfits</p>
+            <p><b>Gents:</b> Green, Purple or Yellow Kurta</p>
+            <p><b>Decoration:</b> Purple Flowers, Green Leaves & Yellow Marigold</p>
+            <p>Let's celebrate this beautiful day together! ❤️</p>
+        </div>
+
+        <button onclick="showEvents()">Back to Invitation</button>
+
+    </section>
+
+
+    <!-- PAGE 4: HALDI -->
+    <section id="haldi" style="display:none; text-align:center; padding:40px 20px;">
+
+        <div class="top-design">✦ ❀ ✦</div>
+
+        <p class="welcome">SULTAN & SAEEDA</p>
+
+        <h1>Haldi Ceremony</h1>
+
+        <div class="gold-line"></div>
+
+        <h2>22 December 2026</h2>
+
+        <p class="message">A Beautiful Celebration of Love</p>
+
+        <h2>Our Haldi Celebration 🌿</h2>
+
+        <img src="haldi.png" alt="Haldi Decoration"
+             style="width:80%; max-width:550px; border:3px solid gold; border-radius:12px; margin:20px auto; display:block;">
+
+        <div class="dress-code">
+            <h2>🌸 Theme & Dress Code 🌸</h2>
+            <h3>Banana Leaves & Mogra</h3>
+            <p><b>Ladies:</b> Yellow, White or Green Outfits</p>
+            <p><b>Gents:</b> White or Green Kurta</p>
+            <p><b>Decoration:</b> Banana Leaves, White Mogra & Yellow Marigold</p>
+        </div>
+
+        <button onclick="showEvents()">Back to Invitation</button>
+
+    </section>
+
+
+    <!-- PAGE 5: NIKAH -->
+    <section id="nikah" style="display:none; text-align:center; padding:40px 20px;">
+
+        <div class="top-design">✦ ❀ ✦</div>
+
+        <p class="welcome">SULTAN & SAEEDA</p>
+
+        <h1>Nikah Ceremony 🤍</h1>
+
+        <div class="gold-line"></div>
+
+        <h2>25 December 2026</h2>
+
+        <p class="message">A Blessed Beginning of Our Forever</p>
+
+        <img src="nikah.png" alt="Royal Nikah Decoration"
+             style="width:80%; max-width:550px; border:3px solid gold; border-radius:12px; margin:20px auto; display:block;">
+
+        <h2>Our Special Moment 💍</h2>
+
+        <img src="qabool-hai.png" alt="Qabool Hai Ceremony"
+             style="width:80%; max-width:550px; border:3px solid gold; border-radius:12px; margin:20px auto; display:block;">
+
+        <div class="dress-code">
+            <h2>🌸 Theme & Dress Code 🌸</h2>
+            <h3>Royal Ivory & Gold</h3>
+            <p><b>Ladies:</b> Ivory, Cream or Pastel Outfits</p>
+            <p><b>Gents:</b> Ivory, Cream or Gold Sherwani</p>
+            <p><b>Decoration:</b> White Flowers, Golden Lanterns & Elegant Drapes</p>
+            <p>May Allah bless this beautiful union. Ameen 🤍</p>
+        </div>
+
+        <button onclick="showEvents()">Back to Invitation</button>
+
+    </section>
+
+
+    <!-- PAGE 6: RECEPTION -->
+    <section id="reception" style="display:none; text-align:center; padding:40px 20px;">
+
+        <div class="top-design">✦ ❀ ✦</div>
+
+        <p class="welcome">SULTAN & SAEEDA</p>
+
+        <h1>Reception ❤️</h1>
+
+        <div class="gold-line"></div>
+
+        <h2>27 December 2026</h2>
+
+        <p class="message">A Grand Celebration of Our New Beginning</p>
+
+        <h2>Royal Reception Decoration ✨</h2>
+
+        <img src="reception-couple.png" alt="Reception Couple"
+             style="width:80%; max-width:550px; border:3px solid gold; border-radius:12px; margin:20px auto; display:block;">
+
+        <div class="dress-code">
+            <h2>🌹 Theme & Dress Code 🌹</h2>
+            <h3>Maroon & Wine</h3>
+            <p><b>Ladies:</b> Maroon or Wine Gown</p>
+            <p><b>Gents:</b> Black Sherwani</p>
+            <p><b>Decoration:</b> Maroon Roses & Golden Lights</p>
+            <p>Let's celebrate this special day together! ❤️</p>
+        </div>
+
+        <button onclick="showThankYou()">Continue to Thank You 🤍</button>
+
+        <button onclick="showEvents()">Back to Invitation</button>
+
+    </section>
+
+
+    <!-- PAGE 7: THANK YOU -->
+    <section id="thankyou" style="display:none; text-align:center; padding:40px 20px; background:#080808; color:#e8c878;">
+
+        <div class="top-design">✦ ❀ ✦</div>
+
+        <p class="welcome">ALHAMDULILLAH</p>
+
+        <h1>Thank You 🤍</h1>
+
+        <div class="gold-line"></div>
+
+        <img src="thankyou.png" alt="Sultan and Saeeda Thank You"
+             style="width:90%; max-width:550px; border:2px solid gold; border-radius:12px; margin:20px auto; display:block;">
+
+        <h2>With Love & Gratitude</h2>
+
+        <h2>SULTAN & SAEEDA</h2>
+
+        <p class="footer">Alhamdulillah for everything. ❤️</p>
+
+        <button onclick="showEvents()">Back to Invitation</button>
+
+    </section>
+
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
